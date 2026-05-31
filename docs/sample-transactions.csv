@@ -1,0 +1,7 @@
+date,description,amount,type,currency,category
+2026-05-01,Salary Credit,45000,income,INR,Salary
+2026-05-02,Zomato Dinner,480,expense,INR,Food
+2026-05-03,Uber to Office,320,expense,INR,Travel
+2026-05-05,Amazon Headphones,1499,expense,INR,Shopping
+2026-05-07,Room Rent,9000,expense,INR,Rent
+2026-05-10,Online Course,1200,expense,INR,Education
